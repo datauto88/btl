@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ưu đãi xe hơi</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #545252;
+        margin: 0;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .deals-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .deal-card {
+        background: #a19d9d;
+        width: 350px; /* tăng chiều rộng */
+        height: 420px;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        position: relative;
+        transition: transform 0.2s;
+      }
+      .deal-card:hover {
+        transform: translateY(-5px);
+      }
+      .deal-card img {
+        max-width: 100%;
+        border-radius: 10px;
+        height: 160px;
+        object-fit: cover;
+      }
+      .deal-card h3 {
+        margin: 10px 0 5px;
+        font-size: 18px;
+      }
+      .deal-card p {
+        margin: 5px 0;
+      }
+      .badge {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: red;
+        color: #fff;
+        padding: 5px 10px;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+      .favorite {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 22px;
+        color: #aaa;
+        cursor: pointer;
+        transition: color 0.2s;
+      }
+      .favorite.active {
+        color: red;
+      }
+      .btn-buy {
+        background: #007bff;
+        color: #fff;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background 0.3s;
+      }
+      .btn-buy:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Ưu đãi đặc biệt</h1>
+    <div class="deals-container">
+      <div class="deal-card">
+        <span class="badge">-50 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
+          alt="Honda Civic"
+        />
+        <h3>Honda Civic 2024</h3>
+        <p><del>900.000.000đ</del> <strong>850.000.000đ</strong></p>
+        <p>🎁 Tặng gói bảo dưỡng 1 năm</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+      <div class="deal-card">
+        <span class="badge">-70 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800"
+          alt="Toyota Camry"
+        />
+        <h3>Toyota Camry 2024</h3>
+        <p><del>1.200.000.000đ</del> <strong>1.130.000.000đ</strong></p>
+        <p>🎁 Tặng 1 năm bảo hiểm thân vỏ</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+      <div class="deal-card">
+        <span class="badge">-100 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1549924231-f129b911e442?w=800"
+          alt="Ford Ranger"
+        />
+        <h3>Ford Ranger 2024</h3>
+        <p><del>950.000.000đ</del> <strong>850.000.000đ</strong></p>
+        <p>🎁 Tặng thẻ xăng 10 triệu</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+      <div class="deal-card">
+        <span class="badge">-30 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=800"
+          alt="Mazda CX-5"
+        />
+        <h3>Mazda CX-5</h3>
+        <p><del>800.000.000đ</del> <strong>770.000.000đ</strong></p>
+        <p>🎁 Tặng camera hành trình</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+      <div class="deal-card">
+        <span class="badge">-60 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1525609008814-1c56c0a1e2d9?w=800"
+          alt="Hyundai Santa Fe"
+        />
+        <h3>Hyundai Santa Fe</h3>
+        <p><del>1.100.000.000đ</del> <strong>1.040.000.000đ</strong></p>
+        <p>🎁 Tặng bảo dưỡng 2 năm</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+      <div class="deal-card">
+        <span class="badge">-40 Triệu</span>
+        <i class="fa-regular fa-heart favorite"></i>
+        <img
+          src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800"
+          alt="Kia Seltos"
+        />
+        <h3>Kia Seltos</h3>
+        <p><del>720.000.000đ</del> <strong>680.000.000đ</strong></p>
+        <p>🎁 Tặng dán phim cách nhiệt</p>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+    </div>
+
+    <script>
+      // Toggle trái tim yêu thích
+      document.querySelectorAll(".favorite").forEach((icon) => {
+        icon.addEventListener("click", function () {
+          this.classList.toggle("active");
+          this.classList.toggle("fa-regular");
+          this.classList.toggle("fa-solid");
+        });
+      });
+
+      // Khi bấm nút mua thì đổi thành Đã nhận
+      document.querySelectorAll(".btn-buy").forEach((button) => {
+        button.addEventListener("click", function () {
+          this.textContent = "✅ Đã nhận";
+          this.disabled = true;
+          this.style.backgroundColor = "#4CAF50";
+          this.style.cursor = "not-allowed";
+        });
+      });
+    </script>
+  </body>
+</html>
